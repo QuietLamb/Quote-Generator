@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1c2526;
+  color: #e0e0e0;
+  font-family: "Arial", sans-serif;
+}
+
+.quote-container {
+  background: #2e3b3e;
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+.quote-container:hover {
+  box-shadow: 0 4px 10px cyan;
+}
+.quote-container:hover .generate-btn {
+  box-shadow: 0 2px 4px cyan;
+}
+
+.quote-text {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.4;
+  color: #c9d6df;
+}
+
+.author {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #a0b3b8;
+  margin-bottom: 2rem;
+}
+
+.generate-btn {
+  background: #526d82;
+  color: #e0e0e0;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.generate-btn:hover {
+  background: #6b8291;
+}
+
+.generate-btn:active {
+  background: #445c6e;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.quote-text,
+.author {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@media (max-width: 480px) {
+  .quote-text {
+    font-size: 1.2rem;
+  }
+  .author {
+    font-size: 0.9rem;
+  }
+  .quote-container {
+    padding: 1.5rem;
+  }
+}
+.button-section {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
